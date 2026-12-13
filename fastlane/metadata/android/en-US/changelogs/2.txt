@@ -1,0 +1,1 @@
+This release introduces a Material 3 Expressive redesign, clearer Wi-Fi discovery and camera verification, and updated navigation for recordings, downloads, and settings. Connection and transfer cancellation are more reliable.
